@@ -1,7 +1,7 @@
 ﻿# Threat Model
 
 ## 1. Level 0 DFD
-See `docs/dfd-level0.drawio`.
+See `docs/dfd-level1.png` (Level 1 DFD) and `docs/use-case-misuse-case.png` (use case and misuse case diagram).
 - **External Entities:** Analyst, Admin
 - **Process:** 1.0 Incident Tracker (Flask App)
 - **Data Store:** D1 SQLite Database (`users`, `incidents`, `audit_log`)
