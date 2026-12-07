@@ -1,4 +1,4 @@
-# Security Policy - SecureTrack
+# Security Policy - SOC-Incident-Vault
 
 ## Implemented Security Controls
 - **Authentication:** Argon2id password hashing (`argon2-cffi`), 5-attempt account lockout, and rate limiting (`Flask-Limiter`).

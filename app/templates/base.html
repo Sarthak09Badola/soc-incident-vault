@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>{% block title %}SecureTrack{% endblock %}</title>
+  <title>{% block title %}SOC-Incident-Vault{% endblock %}</title>
   <style>
     body { font-family: system-ui, sans-serif; max-width: 820px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
     nav { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e5e7eb; padding-bottom: 0.75rem; margin-bottom: 1.5rem; }
@@ -21,7 +21,7 @@
 <body>
   <nav>
     <div>
-      <strong>SecureTrack</strong>
+      <strong>SOC-Incident-Vault</strong>
       {% if current_user.is_authenticated %}
         <a href="{{ url_for('index') }}">Home</a>
         <a href="{{ url_for('incidents.list_incidents') }}">Incidents</a>

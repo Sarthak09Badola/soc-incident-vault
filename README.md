@@ -1,7 +1,7 @@
-# SecureTrack - Secure Incident Management Web Application
+# SOC-Incident-Vault - Secure Incident Management Web Application
 
 ## 1. Project Overview
-SecureTrack is a security-hardened web application built with Python and Flask for recording, investigating, and managing operational security incidents. Engineered using a security-by-design approach aligned with the OWASP Top Ten, NIST SP 800-63B, and STRIDE threat modeling, it enforces layered defenses across authentication, access control, input handling, session management, and audit logging.
+SOC-Incident-Vault is a security-hardened web application built with Python and Flask for recording, investigating, and managing operational security incidents. Engineered using a security-by-design approach aligned with the OWASP Top Ten, NIST SP 800-63B, and STRIDE threat modeling, it enforces layered defenses across authentication, access control, input handling, session management, and audit logging.
 
 ## 2. Key Features
 - **Role-Based Access Control (RBAC):** Separate `Analyst` and `Admin` roles enforced via `@role_required`.

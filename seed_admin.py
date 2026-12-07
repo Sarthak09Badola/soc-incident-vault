@@ -17,7 +17,7 @@ with app.app_context():
             raise SystemExit("Password must be at least 12 characters.")
         admin = User(
             username="admin",
-            email="admin@securetrack.local",
+            email="admin@soc-incident-vault.local",
             password_hash=ph.hash(password),
             role="admin",
             is_active=True,

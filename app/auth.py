@@ -27,7 +27,7 @@ COMMON_PASSWORDS = {
     "changeme1234",
     "iloveyou1234",
     "football1234",
-    "securetrack123",
+    "soc-incident-vault123",
 }
 
 

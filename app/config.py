@@ -9,7 +9,7 @@ DEV_FALLBACK_KEY = "dev-change-this-secret-key"
 
 class Config:
     SECRET_KEY = os.getenv("SECRET_KEY", DEV_FALLBACK_KEY)
-    SQLALCHEMY_DATABASE_URI = os.getenv("DATABASE_URL", "sqlite:///securetrack.db")
+    SQLALCHEMY_DATABASE_URI = os.getenv("DATABASE_URL", "sqlite:///SOC-Incident-Vault.db")
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     SESSION_COOKIE_HTTPONLY = True
     SESSION_COOKIE_SAMESITE = "Lax"
