@@ -11,7 +11,7 @@ SOC-Incident-Vault is a security-hardened web application built with Python and 
 
 ## 3. Project Structure
 ```text
-secure-incident-tracker/
+soc-incident-vault/
 |-- app/
 |   |-- __init__.py        # App factory, security headers, config guards
 |   |-- admin.py           # Admin user management & audit log routes
@@ -35,8 +35,8 @@ secure-incident-tracker/
 ## 4. Setup & Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Sarthak09Badola/secure-incident-tracker.git
-   cd secure-incident-tracker
+   git clone https://github.com/Sarthak09Badola/soc-incident-vault.git
+   cd soc-incident-vault
    ```
 2. Create and activate a virtual environment:
    ```bash
